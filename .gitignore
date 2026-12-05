@@ -1,2 +1,18 @@
 public/
 __pycache__/
+
+# Security guardrails
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials.json
+secrets.*
+data/
+exports/
+*.csv
+*.xlsx
+*.sqlite
+*.db

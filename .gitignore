@@ -16,3 +16,8 @@ exports/
 *.xlsx
 *.sqlite
 *.db
+
+# Exception: this repo publishes public regulatory datasets (see CLAUDE.md guardrails).
+# Secrets/keys/.env/xlsx/db stay ignored everywhere, including under data/.
+!data/
+!data/**/*.csv

@@ -1,2 +1,23 @@
 public/
 __pycache__/
+
+# Security guardrails
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials.json
+secrets.*
+data/
+exports/
+*.csv
+*.xlsx
+*.sqlite
+*.db
+
+# Exception: this repo publishes public regulatory datasets (see CLAUDE.md guardrails).
+# Secrets/keys/.env/xlsx/db stay ignored everywhere, including under data/.
+!data/
+!data/**/*.csv

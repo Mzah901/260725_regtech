@@ -1,6 +1,7 @@
 # Rules for scraping legal sources, with an index of public sources and APIs (memo)
 
-**Date:** 2026-11-14 (index added 2026-12-15)
+**Date:** 2026-11-14
+**Updated:** 2026-12-15 (source index added)
 **Status:** _Draft, not yet reviewed by the owner._ Built with Claude Opus 5.5.
 **Idea:** #6 "Data Scrapping Rules?" (Ideas Index). It unblocks #13, #23 and #31.
 

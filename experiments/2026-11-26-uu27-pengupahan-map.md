@@ -28,7 +28,7 @@ Pilot chapter: wages (Pengupahan), BAB XIII Bagian Kedua, Pasal 134 to Pasal 154
 - UU 13/2003 Pasal 88 to Pasal 98: https://pasal.id/peraturan/uu/uu-no-13-tahun-2003 (official PDF https://peraturan.go.id/files/UU+13-2003.pdf).
 - UU 6/2023 Pasal 81: https://pasal.id/peraturan/uu/uu-no-6-tahun-2023 (official PDF https://peraturan.go.id/files/uu-no-6-tahun-2023.pdf; marked verified against it by Pasal.id).
 - Putusan MK 168/PUU-XXI/2023, amar (section 5): https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_11215_1730375514.pdf (687 pages).
-- Putusan MK 100/PUU-X/2012 (old Pasal 96): only the Pasal.id database summary, https://pasal.id/peraturan/putusan-mk/puu-mk-100-2012.
+- Putusan MK 100/PUU-X/2012 (old Pasal 96): Pasal.id record https://pasal.id/peraturan/putusan-mk/puu-mk-100-2012. The first run used only this summary. On 15 Dec 2026 the amar was read in the official decision PDF from s.mkri.id (67 pages).
 
 No employer material was used. The task brief arrived with references to work files and earlier work notes; all of them were set aside, and every fact here was taken again from the public sources above.
 
@@ -46,9 +46,9 @@ No employer material was used. The task brief arrived with references to work fi
   - minimum wage is now set by formula or by decent-living needs (kebutuhan hidup layak), taking the higher figure (Pasal 139);
   - the micro and small business wage floor is now 50% of the minimum wage (Pasal 144 ayat (3));
   - minimum-wage exemptions return through the governor (Pasal 140 ayat (6) to (8));
-  - wage claims now have no time limit (Pasal 152, the reverse of old Pasal 96);
-  - criminal fines move to KUHP categories, and Pasal 287 ayat (3) exempts agreed wages in micro and small businesses.
-- No counterpart found for old Pasal 191A huruf b: the rule barring employers from reducing wages already set above the minimum wage. The transitional chapter (Pasal 300 to 306) does not cover wages, and a text search found nothing. If the rule is really gone from the statute, that is a finding in itself. A person should confirm it.
+  - wage claims have no time limit (Pasal 152). This restates the result of MK 100/PUU-X/2012: the Court struck old Pasal 96 (2-year limit) on 19 Sep 2013, and UU 6/2023 later deleted it, so Pasal 152 is not a reversal of a rule then in force;
+  - criminal fines move to KUHP categories, and Pasal 287 ayat (3) exempts agreed wages in micro and small businesses. For individuals the maximum fine goes down (old Rp400 million, now kategori IV, Rp200 million under Pasal 79 ayat (1) huruf d UU 1/2023) and the old minimums are gone; for corporations it goes up to kategori VI.
+- No counterpart found for old Pasal 191A huruf b: the rule barring employers from reducing wages already set above the minimum wage. A text search of UU 27 found nothing. Pasal 300 covers lawsuits still pending, which can include wage disputes, but it does not restate this ban (Pasal 301 to 306 not re-read). A similar ban still exists in Pasal 83 ayat (1) PP 36/2021, kept by Pasal 310 "sepanjang tidak bertentangan" (Pasal.id text, not checked against the PDF; whether PP 49/2025 changed it is unchecked). So the ban is gone from the statute but may live on in the PP. A person should confirm it.
 - "Pengusaha" becomes "Pemberi Kerja" in several duties (Pasal 135, 144, 149). That widens who the duty applies to. This is worth a legal reading.
 
 ## Known limitations and error notes
@@ -58,7 +58,9 @@ No employer material was used. The task brief arrived with references to work fi
 - The UU 27 text comes from OCR. Quoted phrases in the map were checked against the page images (see Method, step 6). Everything else in the notes is paraphrase.
 - The cross-reference search for Pasal 134 to 154 ran on OCR text, including common misreadings (l, I, t, O for digits). A reference garbled some other way could still have been missed.
 - The "no counterpart" result for old Pasal 191A also rests on an OCR text search.
-- MK 100/PUU-X/2012 is cited from the database summary only. Its amar was not read.
+- MK 100/PUU-X/2012: amar read on 15 Dec 2026 (granted in full; Pasal 96 UU 13/2003 void). The reasoning in the decision was not studied.
+- Whether Pasal 79 UU 1/2023 (the fine categories) was later amended is unchecked.
+- The second check of 15 Dec 2026 did not redo the MK 168 amar mapping (items 9 to 18). That mapping is still from the first run.
 - No check yet on which implementing regulations of the old wage rules survive under Pasal 310 (for example the PP on wages). That is a separate experiment.
 
 ## Conflict-of-interest disclosure
@@ -67,4 +69,4 @@ The owner works in Indonesian regulatory compliance. This map was built only fro
 
 ## What the owner reviewed
 
-Nothing yet.
+Nothing yet. On 15 Dec 2026 Claude re-checked the quotes and corrected rows 33 to 35, 37 and 41 against Pasal.id text and the MK 100 decision. That is a second pass by a model, not a review.

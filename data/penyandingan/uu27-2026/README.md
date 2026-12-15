@@ -19,7 +19,7 @@ Kolom `pengupahan.csv`:
   - `tetap`: isi sama, hanya penyesuaian kata (misalnya "Pengusaha" menjadi "Pemberi Kerja");
   - `diubah`: ada perubahan isi;
   - `dipecah`: satu pasal lama menjadi beberapa pasal atau ayat baru;
-  - `baru`: norma baru di UU No. 27 Tahun 2026;
+  - `baru`: norma baru di UU No. 27 Tahun 2026. `pasal_lama` boleh terisi bila pasal itu sudah dihapus atau dibatalkan sebelum UU 27 dan hanya dicatat sebagai latar (contoh baris 37);
   - `dihapus sebelum UU 27`: pasal lama yang sudah dihapus UU No. 6 Tahun 2023;
   - `tidak ada padanan`: pasal lama yang sudah dicari padanannya tetapi tidak ditemukan di UU No. 27 Tahun 2026.
 - `putusan_mk_168`: nomor amar Putusan MK 168/PUU-XXI/2023 yang memberi makna bersyarat pada pasal lama itu.

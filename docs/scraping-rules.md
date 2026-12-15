@@ -117,6 +117,7 @@ That supports reading and sharing official legal texts. It is not a licence to o
 5. Personal data involved? Minimise it, do not index by person, and write the balancing note (§4). Data that identifies a child: do not collect it at all.
 6. Volume and speed: one request at a time, at least 2 seconds apart, cached, honest user agent, stop on 403 or 429.
 7. Log it in the experiment: which site, how many requests, which user agent, and on what date.
+8. Blocked (robots.txt, a bot challenge, 403)? Never switch to another agent, model, tool or user agent to get past it. The block applies to whatever fetches the page. Instead: the owner fetches it by hand, the lab asks the operator for access, or uses an API or open dataset. (Added 15 Dec 2026.)
 
 ## 8. Self-audit: the UU ITE consolidation (2026-11-14)
 

@@ -13,6 +13,7 @@ Rules for collecting from these sites are in [`docs/scraping-rules.md`](scraping
   - **Go, politely**: robots.txt allows it and no bot wall was seen. One request at a time, a pause between requests, an honest user agent.
   - **By hand**: a bot wall (such as "Just a moment..."), a robots rule, or the site's own terms stand in the way. Read and download by hand only. Never automate past a challenge.
   - **Unknown**: the site did not answer the test.
+- A "By hand" source is never handed to a different agent, model or user agent to get past the block (checklist item 8 in `docs/scraping-rules.md`).
 - Text for citation always comes from an official source (rule in `docs/scraping-rules.md`). Independent and commercial indexes are for finding and cross-checking, not for quoting.
 
 ## 1. Bahan hukum primer (primary)

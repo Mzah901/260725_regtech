@@ -1,10 +1,13 @@
-# Rules for scraping legal sources (memo)
+# Rules for scraping legal sources, with an index of public sources and APIs (memo)
 
 **Date:** 2026-11-14
+**Updated:** 2026-12-15 (source index added)
 **Status:** _Draft, not yet reviewed by the owner._ Built with Claude Opus 5.5.
 **Idea:** #6 "Data Scrapping Rules?" (Ideas Index). It unblocks #13, #23 and #31.
 
-**Output:** [`docs/scraping-rules.md`](../docs/scraping-rules.md), a memo with a go/no-go verdict per source site and a checklist to run before any automated collection.
+**Output:**
+- [`docs/scraping-rules.md`](../docs/scraping-rules.md): a memo with a go/no-go verdict per source site and a checklist to run before any automated collection.
+- [`docs/public-sources-index.md`](../docs/public-sources-index.md) (added 15 Dec 2026): an index of bahan hukum primer, sekunder and tersier sources, with whether each has an API and a first reading of whether it may be crawled.
 
 ## Question / hypothesis
 
@@ -75,9 +78,41 @@ Claude Code (desktop) with Claude Opus 5.5 and the Pasal.id MCP connector; `curl
 - PP 17/2025 text was extracted from a scanned PDF and has OCR errors (for example, the enactment date reads "27 Maret 2021"; it is 2025).
   The Minister's decree on "likely to be used by children" indicators was not read.
 
+## Follow-up, 15 Dec 2026: index of public sources and APIs
+
+**Question.** Beyond the six sites above, which public sources of bahan hukum primer, sekunder and tersier can the lab find, read or harvest, and which offer an API or allow polite crawling?
+Hypothesis: Indonesian regulation and decision sources have no public API and are often behind bot walls; scholarly, statistics and foreign legislation sources have APIs.
+
+**Method.**
+1. Listed candidates from memory and from the owner's suggestions (datahukum.com, peraturan.go.id, peraturan.bpk.go.id, Justisio, Hukumonline public pages, MA and MK decisions).
+2. Sent one GET request to each candidate API endpoint or listing page, one second apart, with a plain user agent (`curl`). Recorded the HTTP status and the start of the reply (data, API error, or a bot challenge page).
+3. Read robots.txt for each site that answered.
+4. Web search for each independent index, for MK and naskah akademik sources, for journal harvesting (OAI-PMH) and for open datasets of Indonesian legal text.
+5. Gave each source a first "Crawl?" reading: API, Go politely, By hand, or Unknown.
+
+**Sources.** The sites and endpoints linked in `docs/public-sources-index.md`. The datahukum.com operators and launch date come from a news search result (DDTC News), not from the site.
+
+**Result.**
+- **Hypothesis supported.** No official Indonesian regulation or decision index offers a public API. JDIHN and Justisio have API paths but disallow them in robots.txt.
+- **MK verdict changed.** On 14 Nov the MK decisions were "go". On 15 Dec the mkri.id decision list (and Jurnal Konstitusi) answered with a bot challenge, so listing is now by hand; single PDFs on s.mkri.id can still be fetched by link. `docs/scraping-rules.md` is updated.
+- MA (Direktori Putusan, JDIH MA, court SIPP) sets `ai-train=no, use=reference` and sits behind a challenge: by hand.
+- Polite crawling looks possible for peraturan.go.id, JDIHN (outside its API paths), Komisi Yudisial and datahukum.com (terms still unread).
+- APIs that responded: Jurnal Legislasi Indonesia (OAI-PMH), DOAJ, OpenAlex, Crossref, Semantic Scholar (rate-limited), Wikipedia, BPS (key needed), World Bank, legislation.gov.uk, Federal Register, GovInfo and Congress.gov (key needed), GitHub.
+- The Satu Data Indonesia CKAN path returned 404; KBBI Daring disallows all bots; BPHN, DPR and Neliti refused the test request (403); Garuda and SINTA did not answer. No single public index of naskah akademik was found.
+- Four open datasets of Indonesian legal text were found on Hugging Face, Mendeley and GitHub.
+
+**Limitations.**
+- A responding endpoint or an open robots.txt is not permission. Terms pages were not read for datahukum.com, Justisio, the journal portals or the foreign APIs.
+- A 403 or no reply to a plain `curl` request may be a bot filter, not a closed site.
+- Coverage, accuracy and licence of the open datasets were not checked.
+- The first draft of the list (from memory) said Satu Data runs CKAN and gave a wrong World Bank indicator code. Both were caught by the test requests and corrected.
+- Not exhaustive: ministry and regional JDIH portals and university repositories were not surveyed.
+- Conflict of interest: the author works at Hukumonline, which sells a regulation database and is listed in the index. Only its login-free public pages are referenced.
+
 ## What the owner reviewed
 
 _Pending._ Plan: read the whole memo, then decide:
 - Do you agree with the per-site verdicts, especially Pasal.id?
 - Should the UU ITE source files be re-sourced from the official PDFs?
 - Should the lab ask Pasal.id for a licence, or stay within MCP limits?
+- Index (15 Dec): do the "Crawl?" readings match how you would use each source, and should Hukumonline be listed at all?

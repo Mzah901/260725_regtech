@@ -68,9 +68,9 @@ The official PDFs could not simply be converted instead. UU 19/2016 stores its n
   _as last amended by UU 1/2024_. After UU 1/2024, Pasal 27 has no ayat (3), and Pasal 45 ayat (3) is the **gambling** penalty.
   Pasal 622(10)(b) maps both to KUHP Pasal 441 (insult via IT), which suggests the drafters meant the old 2016 defamation provisions.
   Read literally, the gambling penalty would be revoked; read by intent, it stays. The text marks this as open and does not treat Pasal 45(3) as revoked.
-- **Database error found.** Pasal.id lists MK 50/PUU-XXIV/2026 as "inkonstitusional bersyarat" and quotes a long list of conditional meanings for UU ITE Pasal 27A, 28(2), 32(1) and 35.
+- **Database error found (since fixed).** On 14 Nov 2026 Pasal.id listed MK 50/PUU-XXIV/2026 as "inkonstitusional bersyarat" and quotes a long list of conditional meanings for UU ITE Pasal 27A, 28(2), 32(1) and 35.
   That text is the applicants' petitum. The Court's real ruling is "Menyatakan permohonan para Pemohon tidak dapat diterima" (the petition was unclear).
-  Relying on the summary would have added four false annotations. Reported to Pasal.id on 2026-11-14 (report #122). 78/PUU-XXI/2023 was granted only on UU 1/1946 and KUHP Pasal 310, not on UU ITE.
+  Relying on the summary would have added four false annotations. Reported to Pasal.id on 2026-11-14 (report #122); by 14 Dec 2026 Pasal.id shows "Tidak Dapat Diterima". 78/PUU-XXI/2023 was granted only on UU 1/1946 and KUHP Pasal 310, not on UU ITE.
 - Only one conditional MK ruling still bites on text that is in force: 311/PUU-XXIV/2026 on Pasal 40(2b), which requires notice before access is cut.
   The rulings on 27A, 28(2)–(3), 45(4) and 45A(2)–(3) concern provisions that expired on 2 January 2026. They are kept as history.
 

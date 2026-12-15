@@ -43,6 +43,7 @@ Claude Code (cloud session) with Claude Opus 5.5, the Pasal.id MCP connector and
 - WGI figures are from a secondary aggregator, and the World Bank revised the series in December 2025.
 - The owner's 2024 De Jure article is now used (P9, section 2b, one paragraph in the column). Its data covers 2018–2022 only. The column's voice still hasn't been reviewed by the owner.
 - Pasal 47 ayat (3) UU 12/2011 was first cited in its original wording; UU 15/2019 changed it. Fixed. Other amendments to UU 12/2011 were not checked beyond Pasal 46–47.
+- Second check, 15 Dec 2026 (model, not the owner): Pasal 46 ayat (2), Pasal 47 ayat (3) as amended by UU 15/2019, Pasal 96 UU 13/2022 and Pasal 20 PP 71/2019 match the Pasal.id text; Pasal 9 Perpres 87/2014 matches too. The Penjelasan of Pasal 7 ayat (1) huruf b UU 12/2011 is cut off in Pasal.id and stays Unknown. UU 13/2022 was not checked for changes to Pasal 46–47. The Pasal.id text of these laws is machine-parsed, not checked against the official PDF.
 
 ## What the owner reviewed and approved
 

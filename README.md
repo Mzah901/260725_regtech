@@ -20,10 +20,9 @@ AI applied to Indonesian regulatory compliance, using public sources only
 
 | Date | Experiment | View | Files |
 |---|---|---|---|
-| 2026-12-15 | [Index of public legal sources and APIs](experiments/2026-12-15-public-sources-index.md) | [Index](docs/public-sources-index.md) | `docs/public-sources-index.md` |
 | 2026-11-26 | [UU 27/2026 old-to-new article map: wages (pilot)](experiments/2026-11-26-uu27-pengupahan-map.md) | [Map and column notes](data/penyandingan/uu27-2026/README.md) | `data/penyandingan/uu27-2026/` |
 | 2026-11-22 | [GitHub as infrastructure for law-making (research note)](experiments/2026-11-22-github-legal-production.md) | [Research note with diagram](docs/github-legislation.md) | `docs/github-legislation.md`, `content/column/github-sebagai-ruang-legislasi.md` |
-| 2026-11-14 | [Rules for scraping legal sources (memo)](experiments/2026-11-14-scraping-rules-memo.md) | [Memo and checklist](docs/scraping-rules.md) | `docs/scraping-rules.md` |
+| 2026-11-14 | [Rules for scraping legal sources, with an index of public sources and APIs (memo)](experiments/2026-11-14-scraping-rules-memo.md) | [Memo and checklist](docs/scraping-rules.md), [source index](docs/public-sources-index.md) | `docs/scraping-rules.md`, `docs/public-sources-index.md` |
 | 2026-11-14 | [Consolidated UU ITE (pilot)](experiments/2026-11-14-uu-ite-consolidation.md) | [Consolidated text](data/consolidation/uu-ite/uu-ite-konsolidasi.md) ([PDF](data/consolidation/uu-ite/uu-ite-konsolidasi.pdf)) | `data/consolidation/uu-ite/`, `scripts/consolidate.py` |
 | 2026-10-11 | [Legal Industry Map (pilot)](experiments/2026-10-11-legal-industry-map.md) | [Interactive map](https://claude.ai/artifact/9iALtpMBCiDZXF4x5zytDw) | `data/legal_industry_map.csv`, `site/legal-industry-map.html` |
 

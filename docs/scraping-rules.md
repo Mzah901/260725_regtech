@@ -1,6 +1,6 @@
 # Rules for collecting Indonesian legal sources automatically
 
-**Memo for the lab, as of 14 November 2026.** Idea #6. Method and limits: `experiments/2026-11-14-scraping-rules-memo.md`.
+**Memo for the lab, as of 14 November 2026.** Idea #6. Method and limits: `experiments/2026-11-14-scraping-rules-memo.md`. A wider index of sources, APIs and crawl readings (15 Dec 2026): [`docs/public-sources-index.md`](public-sources-index.md).
 
 Experimental. Unverified unless marked as reviewed. Not legal advice, and not legal research to rely on.
 
@@ -10,7 +10,7 @@ Experimental. Unverified unless marked as reviewed. Not legal advice, and not le
 |---|---|---|
 | peraturan.go.id | **Go, politely** | robots.txt allows everything; no bot wall seen. |
 | jdihn.go.id | **Go, except `/search-api/`** | robots.txt allows all bots, AI bots named, except the search API. Terms page not read. |
-| mkri.id / s.mkri.id (MK decisions) | **Go, politely, one document at a time** | mkri.id has no robots.txt; s.mkri.id disallows only old sections (e.g. `/bak/`, `/pilkada2017/`). Decisions are public PDFs. Watch personal data. |
+| mkri.id / s.mkri.id (MK decisions) | **Go, politely, one document at a time** | mkri.id has no robots.txt; s.mkri.id disallows only old sections (e.g. `/bak/`, `/pilkada2017/`). Decisions are public PDFs. Watch personal data. **Update 15 Dec 2026:** the mkri.id decision list now answers with a bot challenge, so list and search by hand; single PDFs on s.mkri.id by link only. |
 | putusan3.mahkamahagung.go.id (MA decisions) | **Limited: by hand only** | robots.txt says `search=yes, ai-train=no, use=reference`, and the site sits behind a bot challenge. Heavy personal data. |
 | peraturan.bpk.go.id | **Limited: by hand only** | Parts of the site sit behind a bot challenge. Never automate past it. |
 | pasal.id | **Limited: read through MCP or the website, no scraping** | Terms ban automated bulk extraction without a written licence and claim the structured data as Pasal.id's work. |

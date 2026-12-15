@@ -1,6 +1,6 @@
 # Index of public legal sources and APIs (bahan hukum primer, sekunder, tersier)
 
-**Status:** _Draft, not yet reviewed by the owner._ Checked on 15 December 2026. Method and limits: `experiments/2026-12-15-public-sources-index.md`.
+**Status:** _Draft, not yet reviewed by the owner._ Checked on 15 December 2026. Method and limits: `experiments/2026-11-14-scraping-rules-memo.md` (section "Follow-up, 15 Dec 2026").
 Experimental. Unverified unless marked as reviewed. Not legal advice, and not legal research to rely on.
 
 Rules for collecting from these sites are in [`docs/scraping-rules.md`](scraping-rules.md); this index does not override them.

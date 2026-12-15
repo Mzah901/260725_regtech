@@ -20,6 +20,7 @@ AI applied to Indonesian regulatory compliance, using public sources only
 
 | Date | Experiment | View | Files |
 |---|---|---|---|
+| 2026-11-26 | [UU 27/2026 old-to-new article map: wages (pilot)](experiments/2026-11-26-uu27-pengupahan-map.md) | [Map and column notes](data/penyandingan/uu27-2026/README.md) | `data/penyandingan/uu27-2026/` |
 | 2026-11-22 | [GitHub as infrastructure for law-making (research note)](experiments/2026-11-22-github-legal-production.md) | [Research note with diagram](docs/github-legislation.md) | `docs/github-legislation.md`, `content/column/github-sebagai-ruang-legislasi.md` |
 | 2026-11-14 | [Rules for scraping legal sources (memo)](experiments/2026-11-14-scraping-rules-memo.md) | [Memo and checklist](docs/scraping-rules.md) | `docs/scraping-rules.md` |
 | 2026-11-14 | [Consolidated UU ITE (pilot)](experiments/2026-11-14-uu-ite-consolidation.md) | [Consolidated text](data/consolidation/uu-ite/uu-ite-konsolidasi.md) ([PDF](data/consolidation/uu-ite/uu-ite-konsolidasi.pdf)) | `data/consolidation/uu-ite/`, `scripts/consolidate.py` |

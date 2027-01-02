@@ -96,7 +96,7 @@ No Hukumonline material was used for this experiment, including for checking the
 
 ## What the owner reviewed
 
-The owner marked the consolidation as reviewed on 2027-01-02. No sample size or error count was recorded, so read this as "read and accepted", not as a measured check.
+The owner marked the consolidation as reviewed on 2027-01-02. No sample size or error count was recorded, so take this as the owner's approval, not as a measured check.
 
 Still open, no result recorded:
 - Check these random samples against the official PDFs, count word-level errors per article, and record them here:

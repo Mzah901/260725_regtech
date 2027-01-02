@@ -47,4 +47,4 @@ Claude Code (cloud session) with Claude Opus 5.5, the Pasal.id MCP connector and
 
 ## What the owner reviewed and approved
 
-The owner marked the research note as reviewed on 2026-12-16. No sample size or error count was recorded, so read this as "read and accepted", not as a measured check. The column post still says that its figures have to be checked against the original sources.
+The owner marked the research note as reviewed on 2026-12-16. No sample size or error count was recorded, so take this as the owner's approval, not as a measured check. The column post still says that its figures have to be checked against the original sources.

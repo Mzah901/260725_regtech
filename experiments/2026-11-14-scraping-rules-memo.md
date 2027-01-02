@@ -111,7 +111,7 @@ Hypothesis: Indonesian regulation and decision sources have no public API and ar
 
 ## What the owner reviewed
 
-The owner marked the memo as reviewed on 2026-12-16. No sample size or error count was recorded, so read this as "read and accepted", not as a measured check.
+The owner marked the memo as reviewed on 2026-12-16. No sample size or error count was recorded, so take this as the owner's approval, not as a measured check.
 
 Still open, no answer recorded:
 - Do you agree with the per-site verdicts, especially Pasal.id?

@@ -1,7 +1,7 @@
 # GitHub as infrastructure for law-making (research note + column)
 
 **Date:** 2026-11-22
-**Status:** _Draft, not yet reviewed by the owner._ Built with Claude Code.
+**Status:** Research note owner-reviewed 2026-12-16 (no sample recorded). The column post is still a draft. Built with Claude Code.
 
 **Output:**
 - [`docs/github-legislation.md`](../docs/github-legislation.md): research note with a problem table, a solvability rating, foreign examples, a Mermaid diagram (bagan) and critiques
@@ -47,4 +47,4 @@ Claude Code (cloud session) with Claude Opus 5.5, the Pasal.id MCP connector and
 
 ## What the owner reviewed and approved
 
-Nothing yet.
+The owner marked the research note as reviewed on 2026-12-16. No sample size or error count was recorded, so take this as the owner's approval, not as a measured check. The column post still says that its figures have to be checked against the original sources.

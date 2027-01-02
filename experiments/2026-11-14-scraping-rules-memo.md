@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-14
 **Updated:** 2026-12-15 (source index added)
-**Status:** _Draft, not yet reviewed by the owner._ Built with Claude Opus 5.5.
+**Status:** Owner-reviewed 2026-12-16 (the memo; no sample recorded). The source index added on 15 Dec 2026 is still a draft. Built with Claude Opus 5.5.
 **Idea:** #6 "Data Scrapping Rules?" (Ideas Index). It unblocks #13, #23 and #31.
 
 **Output:**
@@ -111,7 +111,9 @@ Hypothesis: Indonesian regulation and decision sources have no public API and ar
 
 ## What the owner reviewed
 
-_Pending._ Plan: read the whole memo, then decide:
+The owner marked the memo as reviewed on 2026-12-16. No sample size or error count was recorded, so take this as the owner's approval, not as a measured check.
+
+Still open, no answer recorded:
 - Do you agree with the per-site verdicts, especially Pasal.id?
 - Should the UU ITE source files be re-sourced from the official PDFs?
 - Should the lab ask Pasal.id for a licence, or stay within MCP limits?

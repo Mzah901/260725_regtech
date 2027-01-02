@@ -1,7 +1,7 @@
 # GitHub as infrastructure for Indonesian law-making (research note)
 
 **Date:** 2026-11-22
-**Status:** _Draft, not yet reviewed by the owner._ Built with Claude Code.
+**Status:** Owner-reviewed 2026-12-16 (no sample recorded; see the experiment log). Built with Claude Code.
 **Experiment log:** [`experiments/2026-11-22-github-legal-production.md`](../experiments/2026-11-22-github-legal-production.md)
 **Column version:** [`content/column/github-sebagai-ruang-legislasi.md`](../content/column/github-sebagai-ruang-legislasi.md)
 

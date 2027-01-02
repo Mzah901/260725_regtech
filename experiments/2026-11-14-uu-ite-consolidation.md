@@ -1,7 +1,7 @@
 # Consolidated UU ITE (pilot)
 
 **Date:** 2026-11-14
-**Status:** _Draft, not yet reviewed by the owner._ Built with Claude Opus 5.5; a Claude Fable 5.2 re-run is planned as a comparison.
+**Status:** Owner-reviewed 2027-01-02 (no sample recorded). Built with Claude Opus 5.5; a Claude Fable 5.2 re-run is planned as a comparison.
 **Idea:** #8 "Pembuatan Peraturan Konsolidasi" (Ideas Index).
 
 **Output:** `data/consolidation/uu-ite/uu-ite-konsolidasi.md`, built by `scripts/consolidate.py` from the files in `data/consolidation/uu-ite/`.
@@ -96,7 +96,9 @@ No Hukumonline material was used for this experiment, including for checking the
 
 ## What the owner reviewed
 
-_Pending._ Plan:
+The owner marked the consolidation as reviewed on 2027-01-02. No sample size or error count was recorded, so read this as "read and accepted", not as a measured check.
+
+Still open, no result recorded:
 - Check these random samples against the official PDFs, count word-level errors per article, and record them here:
   - changed articles (seed 20261114, 5 of 22, about 23%): **Pasal 13, 18A, 36, 40A, 43**
   - untouched articles from the base text (seed 20261115, 3 of 40), because the base text came through a web-page path that truncated three articles: **Pasal 3, 25, 44**

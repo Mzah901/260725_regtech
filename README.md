@@ -28,6 +28,13 @@ AI applied to Indonesian regulatory compliance, using public sources only
 
 The interactive views are also live at https://statuta.id.
 
+## How we work
+
+AI agents run most of the work; only the owner can mark a result as reviewed.
+Idea → sort → run → validate (owner only) → record → publish (a separate decision).
+These steps started on 2 January 2027. Before that, a result could be published before the owner had checked it, so read each log's status line.
+What this means for readers: https://statuta.id/how-we-work/ (source: `content/pages/how-we-work.md`).
+
 ## Website: https://statuta.id
 
 `python3 scripts/build_map.py` builds the site into `public/` (not committed).

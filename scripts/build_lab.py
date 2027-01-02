@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 EXPERIMENTS_DIR = ROOT / "experiments"
 PAGES_DIR = ROOT / "content" / "pages"
 TEMPLATE = ROOT / "site" / "note.html"
-LOG_URL = "https://github.com/Mzah901/260725_regtech/blob/claude/new-session-euryc2/experiments/"
+LOG_URL = "https://github.com/Mzah901/regulatory-ai-labs/blob/main/experiments/"
 
 # Which sections of a log appear on the page, and the heading they get there.
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
